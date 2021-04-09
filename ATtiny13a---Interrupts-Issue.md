@@ -1,0 +1,1 @@
+If interrupts appear between **cli** and **sei** instructions, there will be no handler to be called.
